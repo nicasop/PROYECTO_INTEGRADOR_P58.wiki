@@ -16,4 +16,4 @@
 * POSTGESQL
 * WILDFLY 22
 * JDK 11 O superior
-* primefaces v 8
+* primefaces jar 8
