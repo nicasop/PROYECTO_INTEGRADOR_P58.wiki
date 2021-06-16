@@ -7,8 +7,8 @@
 * [Instalación y creación de un usuario en Wildfly](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/wiki/Instalaci%C3%B3n-del-servidor-WildFly-y-creaci%C3%B3n-de-un-usuario.)
 
 # DESCRIPCION DEL PROYECTO
-* Nuestro sistema está pensado en crear estadísticas sobre las diferentes posibles estadísticas que puede tener un país como por ejemplo: el número de población total, la tasa de natalidad, la tasa de mortalidad, entre otras estadísticas.
-* Estas se presentaran de forma grafica en una interfaz y en forma de diagramas estadísticos, los cuales servirán de apoyo para una mejor comprensión de los mismos
+Nuestro sistema creara reportes sobre las diferentes estadísticas que tiene un país con datos reales obtenidos de una base de datos, estos reprsentaran indicadores como por ejemplo: el número de población total, la tasa de natalidad, la tasa de mortalidad, entre otros indicadores.
+Estas se presentaran de forma grafica en una interfaz y en forma de diagramas estadísticos, los cuales servirán de apoyo para una mejor comprensión de los mismos
 
 # HERRAMIENTAS UTILIZADAS
 * IDE ECLIPSE
