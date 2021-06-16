@@ -8,6 +8,8 @@
     Password: admin
     Groups: (dejar en blanco)
     Slave host controller: no
+
+
 4. Levantar el servidor web con el comando standalone.bat, ubicado en la carpeta de instalación de Wildfly. D:\jee\wildfly-12.0.0.Final\bin
 5. Ingresar a la consola de administración de Wildfly, que se encuentra en http://localhost:8080[localhost:8080]
 6. Llenar los datos, que ingresamos en el paso 3.
