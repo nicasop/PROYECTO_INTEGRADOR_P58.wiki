@@ -1,9 +1,12 @@
-*INSTALACION Y CONFIGURACION DEL SERVIDOR WILDFLY
++ INSTALACION Y CONFIGURACION DEL SERVIDOR WILDFLY
 
 1. Descargar el instalador desde la ubicación http://wildfly.org/downloads/[Wildfly]
 2. Descomprimir el archivo y buscar el archivo add-user.bat
 3. Se creará el usuario administrador del servidor web.
-Usuario: admin
-Password: admin
-Groups: (dejar en blanco)
-Slave host controller: no
+
+    Usuario: admin
+    Password: admin
+    Groups: (dejar en blanco)
+    Slave host controller: no
+
+
