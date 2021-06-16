@@ -4,12 +4,10 @@
 # INDICE
 * [Descripción del proyecto](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/wiki#descripcion-del-proyecto)
 * [Herramientas Utilizadas](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/wiki#herramientas-utilizadas)
-* [Instalación y creación de usuario de Wildfly](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/wiki/Instalaci%C3%B3n-del-servidor-WildFly-y-creaci%C3%B3n-de-un-usuario.)
 
 # DESCRIPCION DEL PROYECTO
-* SDF
-* SDF
-* ASDF
+* Nuestro sistema está pensado en crear estadísticas sobre las diferentes posibles estadísticas que puede tener un país como por ejemplo: el número de población total, la tasa de natalidad, la tasa de mortalidad, entre otras estadísticas.
+* Estas se presentaran de forma grafica en una interfaz y en forma de diagramas estadísticos, los cuales servirán de apoyo para una mejor comprensión de los mismos
 
 # HERRAMIENTAS UTILIZADAS
 * IDE ECLIPSE
@@ -17,4 +15,4 @@
 * POSTGESQL
 * WILDFLY 22
 * JDK 11 O superior
-* primefaces jar 8
+* primefaces v 8
