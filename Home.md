@@ -16,4 +16,4 @@ Estas se presentarán de forma gráfica en una interfaz y en forma de diagramas 
 * POSTGESQL
 * WILDFLY 22
 * JDK 11 O superior
-* primefaces v 8
+* primefaces jar 8
