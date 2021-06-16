@@ -1,4 +1,4 @@
-** INSTALACION DE ECLIPSE
+## INSTALACION DE ECLIPSE
 
 1. Descargar el instalador de Eclipse JEE en [www.eclipse.org](www.eclipse.org).
 2. Instalar y seleccionar la opcion **ECLIPSE IDE for Enterprise Java Developers.** .
