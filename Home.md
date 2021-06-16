@@ -4,6 +4,7 @@
 # INDICE
 * [Descripción del proyecto](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/wiki#descripcion-del-proyecto)
 * [Herramientas Utilizadas](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/wiki#herramientas-utilizadas)
+* [Instalación y configuración de Wildfly](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/wiki/Instalaci%C3%B3n-del-servidor-WildFly-y-creaci%C3%B3n-de-un-usuario.)
 
 # DESCRIPCION DEL PROYECTO
 * Nuestro sistema está pensado en crear estadísticas sobre las diferentes posibles estadísticas que puede tener un país como por ejemplo: el número de población total, la tasa de natalidad, la tasa de mortalidad, entre otras estadísticas.
