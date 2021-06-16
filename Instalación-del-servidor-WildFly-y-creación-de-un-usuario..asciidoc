@@ -4,8 +4,8 @@
 2. Descomprimir el archivo y buscar el archivo add-user.bat
 3. Se creará el usuario administrador del servidor web.
 
-    Usuario: admin
-    Password: admin
+    Usuario: **
+    Password: **
     Groups: (dejar en blanco)
     Slave host controller: no
 
