@@ -1,4 +1,4 @@
-* # REQUERIMIENTOS FUNCIONALES
+ # REQUERIMIENTOS FUNCIONALES
 
 * 	Visualizar información básica 
 * 	Visualizar resumen de indicadores  
@@ -21,7 +21,7 @@
 * 	Recuperar contraseña 
 * 	Ingresar al portal web 
 
-* # REQUERIMIENTOS NO FUNCIONALES
+ # REQUERIMIENTOS NO FUNCIONALES
 
 * 	Definir una licencia para el proyecto que no sea GNU GPL y argumentar la elección. 
 * 	Crear un repositorio de software en GitHub con una página de README detallada
