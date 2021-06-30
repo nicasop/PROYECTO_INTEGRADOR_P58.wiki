@@ -36,3 +36,6 @@ Estas se presentarán de forma gráfica en una interfaz y en forma de diagramas 
 
 # DIAGRAMA DE CASOS DE USOS
 * [Diagrama de casos de uso](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/blob/main/documentacion/Sistemas%20de%20Informaci%C3%B3n/Iteracion2_ProyectoIntegrador_Grijalva_Sandoval_Villavicencio_Villegas.pdf)
+
+# REQUERIMIENTOS FUNCIONALES Y NO FUNCIONALES
+* [Requerimientos funcionales y no funcionales](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/wiki/Requerimiento-Funcionales-y-No-Funcionales)
