@@ -1,4 +1,4 @@
-* CONECTAR RESPOSITORIO DE GITHUB -ECLIPSE
+* # CONECTAR RESPOSITORIO DE GITHUB -ECLIPSE
 
  1. Window - show view - other - Git-gitRepositori -OPEN
 
