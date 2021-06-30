@@ -32,4 +32,4 @@
 * 	Usar el ciclo de vida en espiral para el desarrollo del software. 
 * 	Los reportes deben exportarse en formato PDF o .xlsx. 
 * 	Los datos deben estar conectados a un Datawerehouse. 
-* > 	Utilizar pentaho para cargar la base de datos. 
+* 	Utilizar pentaho para cargar la base de datos. 
