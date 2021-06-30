@@ -22,10 +22,6 @@ Por medio de la información mostrada en el sistema concientizar a la población
 * [Conectar repositorio de Github-Eclipse](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/wiki/CONECTAR-REPOSITORIO-DE-GITHUB--ECLIPSE)
 * [Uso y configuración de primefaces](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/wiki/USO-Y-CONFIGURACI%C3%93N-DE-PRIMEFACES)
 
-# DESCRIPCIÓN DEL PROYECTO
-Nuestro sistema creará reportes utilizando diferentes estadísticas que tiene un país con datos reales obtenidos de un almacén de datos, estos representan indicadores como por ejemplo: el número de población total, la tasa de natalidad, la tasa de mortalidad, entre otros indicadores.
-Estas se presentarán de forma gráfica en una interfaz y en forma de diagramas estadísticos, los cuales servirán de apoyo para una mejor comprensión de los datos utilizados.
-
 # HERRAMIENTAS UTILIZADAS
 * IDE ECLIPSE
 * PENTAHO COMMUITY
