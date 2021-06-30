@@ -1,25 +1,25 @@
 * # REQUERIMIENTOS FUNCIONALES
 
-•	Visualizar información básica 
-•	Visualizar resumen de indicadores  
-•	Visualizar reporte general 
-•	Visualizar pestaña autores 
-•	Enrutar con repositorio 
-•	Creación de usuarios 
-•	Modificar clave 
-•	Bloquear usuarios  
-•	Consultar usuarios generales 
-•	Filtrar usuarios por tipo 
-•	Registro de actividades 
-•	Visualizar auditoria 
-•	Crear y publicar reportes especializados de operador 
-•	Crear y publicar reportes especializados de administrador 
-•	Seleccionar criterios de búsqueda 
-•	Descarga de reportes 
-•	Eliminar usuarios  
-•	Modificar datos de usuarios 
-•	Recuperar contraseña 
-•	Ingresar al portal web 
+* •	Visualizar información básica 
+* •	Visualizar resumen de indicadores  
+* •	Visualizar reporte general 
+* •	Visualizar pestaña autores 
+* •	Enrutar con repositorio 
+* •	Creación de usuarios 
+* •	Modificar clave 
+* •	Bloquear usuarios  
+* •	Consultar usuarios generales 
+* •	Filtrar usuarios por tipo 
+* •	Registro de actividades 
+* •	Visualizar auditoria 
+* •	Crear y publicar reportes especializados de operador 
+* •	Crear y publicar reportes especializados de administrador 
+* •	Seleccionar criterios de búsqueda 
+* •	Descarga de reportes 
+* •	Eliminar usuarios  
+* •	Modificar datos de usuarios 
+* •	Recuperar contraseña 
+* •	Ingresar al portal web 
 
 * # REQUERIMIENTOS NO FUNCIONALES
 
