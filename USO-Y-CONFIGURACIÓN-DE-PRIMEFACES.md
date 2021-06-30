@@ -1,4 +1,4 @@
-* # Editing USO Y CONFIGURACIÓN DE PRIMEFACES
+* # USO Y CONFIGURACIÓN DE PRIMEFACES
 1. Descargar la librería Primefaces del sitio oficial primefaces.org. Buscar la pestaña Download. Seleccionar la versión de Primefaces que se encuentra en Community Downloads
 
 ![1](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/blob/main/documentacion/Sistemas%20de%20Informaci%C3%B3n/Primefaces/1.png)
