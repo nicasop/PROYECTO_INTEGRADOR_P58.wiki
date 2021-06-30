@@ -16,7 +16,7 @@ Por medio de la información mostrada en el sistema concientizar a la población
 * [Instalación Eclipse](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/wiki/Instalaci%C3%B3n-de-Eclipse)
 
 # DESCRIPCION DEL PROYECTO
-Nuestro sistema creará reportes utilizando diferentes estadísticas que tiene un país con datos reales obtenidos de un almácen de datos, estos representan indicadores como por ejemplo: el número de población total, la tasa de natalidad, la tasa de mortalidad, entre otros indicadores.
+Nuestro sistema creará reportes utilizando diferentes estadísticas que tiene un país con datos reales obtenidos de un almacén de datos, estos representan indicadores como por ejemplo: el número de población total, la tasa de natalidad, la tasa de mortalidad, entre otros indicadores.
 Estas se presentarán de forma gráfica en una interfaz y en forma de diagramas estadísticos, los cuales servirán de apoyo para una mejor comprensión de los datos utilizados.
 
 # HERRAMIENTAS UTILIZADAS
