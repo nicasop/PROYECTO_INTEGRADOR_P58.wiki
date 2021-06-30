@@ -26,5 +26,10 @@ de configuración web.xml. Añadimos al proyecto los facet
 
 ![5](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/blob/main/documentacion/Sistemas%20de%20Informaci%C3%B3n/Primefaces/7.png)
 
+![6](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/blob/main/documentacion/Sistemas%20de%20Informaci%C3%B3n/Primefaces/8.png)
+
 7.  Al finalizar la configuración el proyecto debe mostrar la librería añadida.
+
+![7](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/blob/main/documentacion/Sistemas%20de%20Informaci%C3%B3n/Primefaces/9.png)
+
 8. Para usar primefaces se debe incluir el espacio de nombre. Este código se debe colocar en todas las páginas JSF que van a usar Primefaces
