@@ -24,7 +24,7 @@ Por medio de la información mostrada en el sistema concientizar a la población
 
 # HERRAMIENTAS UTILIZADAS
 * IDE ECLIPSE
-* PENTAHO COMMUITY
+* PENTAHO COMMUNITY
 * POSTGESQL
 * WILDFLY 22
 * JDK 11 O superior
