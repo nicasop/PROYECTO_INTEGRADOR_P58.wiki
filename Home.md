@@ -36,11 +36,11 @@ Por medio de la información mostrada en el sistema concientizar a la población
 * [Diagrama de casos de uso](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/blob/main/documentacion/Sistemas%20de%20Informaci%C3%B3n/Iteracion2_ProyectoIntegrador_Grijalva_Sandoval_Villavicencio_Villegas.pdf)
 
 # DIAGRAMA DE COMPONENTES
-* [Diagrama de casos de uso](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/blob/main/documentacion/DiaComponentes.png)
+* [Diagrama Componentes](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/blob/main/documentacion/DiaComponentes.png)
 
 
 # DIAGRAMA DE CLASES
-* [Diagrama de casos de uso](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/blob/main/documentacion/DiaClases.png)
+* [Diagrama de Clases](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/blob/main/documentacion/DiaClases.png)
 
 # REQUERIMIENTOS FUNCIONALES Y NO FUNCIONALES
 * [Requerimientos funcionales y no funcionales](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/wiki/Requerimiento-Funcionales-y-No-Funcionales)
