@@ -36,7 +36,7 @@ Por medio de la información mostrada en el sistema concientizar a la población
 * [Diagrama de casos de uso](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/blob/main/documentacion/Sistemas%20de%20Informaci%C3%B3n/Iteracion2_ProyectoIntegrador_Grijalva_Sandoval_Villavicencio_Villegas.pdf)
 
 # DIAGRAMA DE COMPONENTES
-* [Diagrama Componentes](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/blob/main/documentacion/DiaComponentes.png)
+* [Diagrama Componentes](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/blob/main/documentacion/Diagrama%20de%20componentes.png)
 
 
 # DIAGRAMA DE CLASES
