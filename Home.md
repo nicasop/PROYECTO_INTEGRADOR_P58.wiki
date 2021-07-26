@@ -44,3 +44,7 @@ Por medio de la información mostrada en el sistema concientizar a la población
 
 # REQUERIMIENTOS FUNCIONALES Y NO FUNCIONALES
 * [Requerimientos funcionales y no funcionales](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/wiki/Requerimiento-Funcionales-y-No-Funcionales)
+
+# PÁGINA WEB 
+* [Pafina web informativa](https://grijalvaanaguanosm.wixsite.com/my-site)
+
