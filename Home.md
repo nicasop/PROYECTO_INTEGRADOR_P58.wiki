@@ -40,7 +40,7 @@ Por medio de la información mostrada en el sistema concientizar a la población
 
 
 # DIAGRAMA DE CLASES
-* [Diagrama de Clases](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/blob/main/documentacion/DiaClases.jpg)
+* [Diagrama de Clases](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/blob/main/documentacion/DiagramaClases.jpg)
 
 # REQUERIMIENTOS FUNCIONALES Y NO FUNCIONALES
 * [Requerimientos funcionales y no funcionales](https://github.com/nicasop/PROYECTO_INTEGRADOR_P58/wiki/Requerimiento-Funcionales-y-No-Funcionales)
